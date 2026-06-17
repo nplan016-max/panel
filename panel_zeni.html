@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZENI PANEL</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="panel-body">
+  <aside class="sidebar">
+    <a class="logo" href="index.html"><span>ZENI</span> PANEL</a>
+    <a class="active" href="#">Обзор</a>
+    <a href="#">Сервера</a>
+    <a href="#">Домены</a>
+    <a href="#">Базы данных</a>
+    <a href="index.html">← На главную</a>
+  </aside>
+
+  <main class="dashboard">
+    <div class="dash-head">
+      <div>
+        <p class="badge">Панель управления</p>
+        <h1>ZENI PANEL</h1>
+      </div>
+      <button>Создать сервер</button>
+    </div>
+
+    <section class="stats">
+      <article><p>Активные сервера</p><h2>0</h2></article>
+      <article><p>Нагрузка CPU</p><h2>0%</h2></article>
+      <article><p>Память</p><h2>0%</h2></article>
+      <article><p>Баланс</p><h2>₸0</h2></article>
+    </section>
+
+    <section class="panel-card empty-state">
+      <h2>Серверов пока нет</h2>
+      <p>Здесь появятся ваши серверы после создания. Сейчас список пустой.</p>
+    </section>
+
+    <section class="table-card">
+      <h2>Мои сервера</h2>
+      <div class="empty-table">
+        <p>Пусто</p>
+        <span>У вас пока нет добавленных серверов.</span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
